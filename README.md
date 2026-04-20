@@ -8,11 +8,13 @@ Este proyecto realiza el procesamiento en batch de un conjunto de datos abiertos
 Se utiliza Apache Spark para analizar información financiera, específicamente valores asociados a activos, pasivos y patrimonio, con el fin de identificar registros relevantes, 
 patrones y concentraciones económicas.
 
-## Tecnologías utilizadas
+## Herramientas utilizadas
 
 - Python
 - Apache Spark
 - Hadoop (HDFS)
+- KAFKA
+- ENTRE OTROS
 
 ## Fuente de datos
 
